@@ -1,0 +1,28 @@
+# Terraform local caches & state (nunca versione state!)
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variaveis com valores reais e segredos
+*.tfvars
+!*.tfvars.example
+.env
+.env.*
+
+# Binarios locais e ferramentas portateis
+tools/
+*.exe
+*.zip
+
+# SO / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

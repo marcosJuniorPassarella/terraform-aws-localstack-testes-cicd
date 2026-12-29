@@ -1,0 +1,8 @@
+project_name              = "iac-pro"
+environment               = "dev"
+aws_region                = "us-east-1"
+use_localstack            = true
+localstack_endpoint       = "http://localhost:4566"
+vpc_cidr                  = "10.20.0.0/16"
+enable_versioning         = true
+lifecycle_expiration_days = 90

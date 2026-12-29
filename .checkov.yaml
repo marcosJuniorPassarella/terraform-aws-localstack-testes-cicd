@@ -1,0 +1,11 @@
+framework:
+  - terraform
+soft-fail: false
+compact: true
+quiet: true
+skip-check:
+  - CKV_AWS_144 # S3 cross-region replication opcional neste lab
+  - CKV_AWS_145 # KMS gerenciado pelo cliente opcional neste lab (usa AES256 por padrao)
+  - CKV_AWS_18  # Access logging opcional no lab LocalStack
+  - CKV2_AWS_62 # Event notification opcional neste lab
+  - CKV2_AWS_11 # VPC flow logs opcionais neste lab
